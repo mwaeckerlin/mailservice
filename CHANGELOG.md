@@ -1,5 +1,8 @@
 # Changelog
 
+- 2026-11-30 **3.5.6**
+    - The stack carries the current state of clamav, mailforward, postfixadmin, postfixadmin-proxy and rspamd: their images are checked every hour and rebuilt when a parent image or a download changed or the image is a week old, their older version lines included, so every line gets the security fixes of its base images
+
 - 2026-11-02 **3.5.5**
     - The webmail describes the admin login the way SnappyMail performs it: the password is generated on the first call of the admin panel and stands in `admin_password.txt` in the data volume, and `SNAPPYMAIL_ADMIN_PASSWORD` sets one of your own. The README had named a fixed `12345`, which no longer exists, so an operator following it could not log in.
 
